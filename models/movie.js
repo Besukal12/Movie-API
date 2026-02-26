@@ -14,7 +14,7 @@ const movieSchema = new mongoose.Schema({
     trim: true,
   },
   relese_year: {
-    type: number,
+    type: Number,
     required: [true, "Release year of the movie is required"],
     min: 1900,
     max: [new Date().getFullYear(), "Release year cannot be in future"],
@@ -27,7 +27,7 @@ const movieSchema = new mongoose.Schema({
     trim: true,
   },
   rating: {
-    type: number,
+    type: Number,
     min: 0,
     max: [10, "Rating cannot be morethan 10"],
     trim: true,
